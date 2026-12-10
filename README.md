@@ -97,3 +97,13 @@ The snapshot is the kit's sealed `input/snapshot.json`: DefiLlama's protocol ind
 fetched 2026-11-14, 758 protocols, watchlist floor $50,000,000. All TVL, growth,
 age, market-cap and peer figures in the board come from that file; nothing is
 invented. Implied values are the entry's own model, not a price or a prediction.
+
+## Bounty
+
+![Bounty](https://make.fun/badge/token-radar-01.svg)
+
+![Rank](https://make.fun/badge/token-radar-01/Tcd115/token-radar-01/rank.svg)
+
+![Reward](https://make.fun/badge/token-radar-01/Tcd115/token-radar-01/reward.svg)
+
+[Build the best token launch radar](https://make.fun/bounty/token-radar-01)
